@@ -1,0 +1,6 @@
+# 產生器用的暫存檔（不想上傳可保留此行；想備份就把下面三行刪掉）
+_gen.py
+_data.py
+_maps.json
+.DS_Store
+Thumbs.db
